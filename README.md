@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm L. Hung 👋
 
-<!--
-**LaruHung/LaruHung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm not a full-time software engineer—I mostly tinker in my spare time. My main focus here is tuning AI agents (especially with **OpenClaw**) to cut through the noise online, filter out what actually matters, and turn messy information into something clear and useful. Along the way, I also share small utilities and tools I build to scratch my own itch.
 
-Here are some ideas to get you started:
+#### 🔍 What I Play Around With
+- **AI Agent Tuning (OpenClaw):** Prompting, configuring, and adjusting agent workflows to find and summarize the exact info I need.
+- **Information Filtering:** Turning chaotic web data and feeds into clean, readable outputs.
+- **Handy Little Tools:** Small scripts and lightweight software built to solve everyday minor annoyances.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 A Few Things I've Made
+
+
+---
+💬 *Feel free to open an Issue if you find something helpful, spot a bug, or have a better way to tune a workflow!*
